@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #eef2ff;
+  color: #202840;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+nav {
+  padding: 16px;
+  background: #202840;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header,
+section {
+  width: min(900px, 92%);
+  margin: 24px auto;
+  padding: 32px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px #2028400d;
+}
+
+header {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 1.2;
+}
+
+h1,
+h2,
+h3 {
+  color: #5145cd;
+}
+
+.intro {
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+button,
+.button-link {
+  display: inline-block;
+  background: #5145cd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover,
+.button-link:hover {
+  background: #39308f;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tags span {
+  padding: 8px 16px;
+  border-radius: 24px;
+  background: #e7e5ff;
+  color: #302777;
+}
+
+article {
+  padding: 12px 0;
+  border-bottom: 1px solid #aab0c4;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aab0c4;
+  border-radius: 8px;
+  background: white;
+  color: #202840;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+form button {
+  margin-top: 10px;
+}
+
+.note {
+  font-size: 0.85rem;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+body.dark {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+body.dark header,
+body.dark section {
+  background: #1f2937;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+  color: #b6b0ff;
+}
+
+body.dark input,
+body.dark textarea {
+  background: #111827;
+  color: white;
+}
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 4px;
+}
